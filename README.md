@@ -46,4 +46,4 @@ Python, Pandas, NumPy, Scikit-learn, XGBoost, Matplotlib
 - `requirements.txt`: Python packages used
 
 ## Author
-Navon Shapurkar
+Navon Isaac Shapurkar
