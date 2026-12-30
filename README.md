@@ -41,5 +41,9 @@ Rather than maximizing in-sample accuracy, this project emphasizes:
 ## Tools Used
 Python, Pandas, NumPy, Scikit-learn, XGBoost, Matplotlib
 
+## Repository Contents
+- `nifty500_ml_stock_prediction.ipynb`: data download, feature engineering, model training and walk-forward validation
+- `requirements.txt`: Python packages used
+
 ## Author
 Navon Shapurkar
